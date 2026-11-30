@@ -31,7 +31,7 @@ rows:
     shared: true
   - time: "14:00–14:45"
     day_1: "Invited talk II: Marius Mosbach"
-    day_1_title: "TBC"
+    day_1_title: "Controlling what LLMs know via unlearning"
     day_2: "Invited talk V: Ilja Kuzborskij"
     day_2_title: "TBC"
   - time: "14:45–15:30"
