@@ -33,7 +33,7 @@ rows:
     day_1: "Invited talk II: Marius Mosbach"
     day_1_title: "Controlling what LLMs know via unlearning"
     day_2: "Invited talk V: Ilja Kuzborskij"
-    day_2_title: "TBC"
+    day_2_title: "Pointwise confidence and generalization in the non-linear least-squares problems"
   - time: "14:45–15:30"
     day_1: "Open Discussion"
     day_2: "Open Problems and Challenges"
