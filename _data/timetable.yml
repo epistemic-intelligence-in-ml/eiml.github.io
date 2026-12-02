@@ -20,7 +20,7 @@ rows:
   - time: "10:30–11:15"
     day_1: "Contributed talks from participants"
     day_2: "Invited talk IV: Isabel Valera"
-    day_2_title: "TBC"
+    day_2_title: "What Latents Can and Cannot Tell Us: Bayesian Reasoning with Structured Latent Variables"
   - time: "11:15–12:00"
     day_1: "Poster Session"
     day_2: "Poster Session"
